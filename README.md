@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Bùi Đức Tuấn
+- Mã học viên: 2A202603902
+- Lớp: K5 · L3B
+- Sản phẩm AI: trợ lý hoàn phí dùng nội bộ ở 12 depot của LogiX-VN. Trợ lý đọc yêu cầu hoàn phí của khách, tra đơn và bảng giá, đề xuất số tiền hoàn và soạn tin trả lời để nhân viên CSKH duyệt. "1 việc" là một yêu cầu hoàn phí.
+- Nguồn số liệu: Dự án của nhóm (trợ lý hoàn phí LogiX-VN, [Lab Day13](https://github.com/buiductuan2884-max/K5-L3B-DAY13-GroupN-LaunchEconomics), dùng tiếp ở [Day23](https://github.com/buiductuan2884-max/K5-Track1-Day23-2A202603902-BuiDucTuan-AI-Product-Roadmap))
 
 | Phần | Ở đâu |
 |---|---|
