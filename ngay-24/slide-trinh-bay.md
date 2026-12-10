@@ -36,3 +36,5 @@ LTV tính trên lợi nhuận gộp: 13,35 triệu đ mỗi depot mỗi tháng �
 ## Link slide của nhóm (nếu có)
 
 <!-- Dán link Google Slides / Canva / PDF ở chế độ ai có link cũng xem được. Không có thì để trống. -->
+
+Bộ 3 slide: [PDF](https://github.com/buiductuan2884-max/K5-Track1-Day24-2A202603902-BuiDucTuan-AI-Product-Economics/blob/main/ngay-24/slide-trinh-bay.pdf) · [PowerPoint](https://github.com/buiductuan2884-max/K5-Track1-Day24-2A202603902-BuiDucTuan-AI-Product-Economics/blob/main/ngay-24/slide-trinh-bay.pptx)
